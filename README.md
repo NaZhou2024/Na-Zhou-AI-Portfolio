@@ -4,6 +4,8 @@
 
 Welcome to my Applied AI portfolio! I have a background in neuroscience research and data science, and I am currently developing my skills in computer vision and deep learning. This portfolio highlights my hands-on projects, technical skills, and progress in applying AI to real-world problems.
 
+My interests include computer vision, machine learning, biomedical image analysis, and data-driven scientific research. I am particularly interested in integrating artificial intelligence with neuroscience and healthcare applications to solve real-world problems.
+
 ## Featured Project
 
 ### Automated Neuronal ROI Segmentation in MICrONS Two-Photon Imaging
@@ -28,11 +30,13 @@ This section includes completed labs and projects involving image classification
 
 ## Technical Skills
 
-- **Programming:** Python, SQL, R
+- **Programming:** Python, SQL, R, JavaScript
 - **Machine Learning:** Data preprocessing, classification, model training, and evaluation
-- **Computer Vision:** CNNs, object detection, image segmentation
+- **Deep Learning:** CNNs, U-Net, and neural network optimization
+- **Computer Vision:** Image classification, object detection, image segmentation
 - **Tools:** Jupyter Notebook, Google Colab, GitHub
-- **Libraries and Frameworks:** PyTorch, TensorFlow/Keras, OpenCV, NumPy, Matplotlib
+- **Libraries and Frameworks:** PyTorch, TensorFlow/Keras, OpenCV, NumPy, Matplotlib, Scikit-learn
+- **Domain Knowledge:** Neuroscience research, two-photon microscopic imaging, Electronic microscopy, craniotomy/surgery, Optogenetics/Whole-cell patch clamp
 
 ## Learning Goals
 
